@@ -115,3 +115,52 @@ copyButton.addEventListener('click', async () => {
   }, 2800);
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+// All audio is opt-in. Stop the loop when the page leaves the foreground.
+const audio = document.querySelector('#ambience');
+const sound = document.querySelector('.audio-control');
+const audioState = document.querySelector('.audio-state');
+function updateSound(){
+  audioState.textContent=audio.paused ? 'Sound off' : 'Sound on';
+  sound.setAttribute('aria-pressed',String(!audio.paused));
+}
+sound.addEventListener('click', async () => {
+  if(!audio.paused){audio.pause();return}
+  audio.volume=.46;
+  try{await audio.play()}
+  catch{audioState.textContent='Retry sound'}
+});
+audio.addEventListener('play',updateSound);
+audio.addEventListener('pause',updateSound);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)audio.pause()});
+
+if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries){
+      if(isIntersecting){
+        target.classList.add('in');
+        observer.unobserve(target);
+      }
+    }
+  },{rootMargin:'0px 0px -5% 0px'});
+  document.querySelectorAll('.photo,.bio,.heading,.project,.journey-grid>div,#contact .wrap').forEach(item=>{
+    item.classList.add('reveal');
+    observer.observe(item);
+  });
+}
+for(const project of document.querySelectorAll('.project')){
+  const cover=project.querySelector('.cover');
+  project.addEventListener('pointermove',event=>{
+    if(event.pointerType!=='mouse'||document.documentElement.classList.contains('paused'))return;
+    const box=cover.getBoundingClientRect();
+    const x=(event.clientX-box.x)/box.width;
+    const y=Math.min(1,(event.clientY-box.y)/box.height);
+    project.style.setProperty('--rx', (0.5-y)*9+'deg');
+    project.style.setProperty('--ry', (x-0.5)*12+'deg');
+    project.style.setProperty('--hover-x',x*100+'%');
+    project.style.setProperty('--hover-y',y*100+'%');
+  });
+  project.addEventListener('pointerleave',()=>{
+    project.style.removeProperty('--rx');project.style.removeProperty('--ry');
+  });
+}
