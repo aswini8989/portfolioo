@@ -1,101 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aswini B | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#cae9ff">
+  <title>Aswini B. — Software Developer &amp; Creative Designer</title>
+  <meta name="description" content="I'm Aswini Balakrishnan, an IT student in Tamil Nadu, India. Explore my projects in web development, machine learning and design.">
+  <meta property="og:title" content="Aswini B. — Software Developer &amp; Creative Designer">
+  <meta property="og:description" content="Web apps, machine learning projects, and design work by Aswini Balakrishnan.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://aswini8989.github.io/portfolioo/assets/meadow.webp">
+  <meta property="og:url" content="https://aswini8989.github.io/portfolioo/">
+  <link rel="canonical" href="https://aswini8989.github.io/portfolioo/">
+  <link rel="icon" href="assets/flower.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/meadow.webp">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="main.js"></script>
 </head>
 <body>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About Me</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <header id="home" class="fade-in">
-    <img src="imageaswini.jpg" alt="Aswini B">
-    <h1>Aswini.B</h1>
-    <p>Aspiring Software Engineer | Creative Designer | Lifelong Learner</p>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 7.5 6a2.4 2.4 0 0 0 3 0L21 6"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.1.79-.25.79-.55v-2.17c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.06-.72.08-.7.08-.7 1.16.09 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.11-.75.41-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.18a11.1 11.1 0 0 1 5.81 0c2.22-1.5 3.19-1.18 3.19-1.18.64 1.6.24 2.78.12 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16l-.01 3.19c0 .31.21.66.8.55A11.6 11.6 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5Zm1.6 7.8v10h3.1v-10zm1.55-5.1a1.82 1.82 0 1 0 0 3.64 1.82 1.82 0 1 0 0-3.64zm3.6 5.1v10h3.1v-4.96c0-1.31.24-2.57 1.87-2.57 1.6 0 1.63 1.49 1.63 2.66v4.87h3.11v-5.49c0-2.7-.58-4.77-3.73-4.77a3.27 3.27 0 0 0-2.94 1.61h-.04V9.3Z"/>
+    </symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="stars" viewBox="0 0 44 45">
+      <path d="M15 5C14 17 11 21 1 24c10 2 14 7 15 18 2-11 4-16 14-19C19 21 17 17 15 5ZM34 1c-.8 6-2 9-8 10 6 2 7 4 8 10 1-6 3-9 9-10-6-1-8-4-9-10Z"/>
+    </symbol>
+    <symbol id="plane" viewBox="0 0 275 140">
+      <path d="M6 128C76 128 134 58 100 54c-36-5-25 101 102-12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" stroke-dasharray="6 7"/>
+      <g stroke="#203957" stroke-linejoin="round" stroke-width="2.2">
+        <path d="m193 29 77-24-26 65-19-21-15 11-1-23Z" fill="#fffdf6"/>
+        <path d="m209 37 61-32-53 40-7 15Z" fill="#b3d3ee"/>
+        <path d="m217 45 8 4-15 11Z" fill="#426582"/>
+      </g>
+    </symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="m4 16 12-12a3 3 0 0 1 4 4L8 20l-6 2zM14 6l4 4M4 16l4 4"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m6 7-5 5 5 5M18 7l5 5-5 5M15 3 9 21"/></symbol>
+    <symbol id="brain" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="m8 15-1.5 7 5.5-3 5.5 3-1.5-7m-7-6 2 2 4-4"/></symbol>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap header-inner">
+      <a href="#home" class="brand" aria-label="Aswini, home">Aswini<svg aria-hidden="true"><use href="#stars"/></svg></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="top-actions">
+        <a href="assets/Aswini-Balakrishnan-Resume.pdf" class="button solid resume" download>Resume <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+        <button class="menu" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
   </header>
-
-  <div class="container">
-    <section id="about" class="fade-in">
-      <h2>About Me</h2>
-      <p>I am a 2nd-year B.Tech IT student at Christ the King Engineering College, passionate about software development and creative design. With strong communication skills, a growth mindset, and hands-on experience in brochure design and editing, I aim to blend tech with creativity.</p>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="my-name">
+      <div class="scene" aria-hidden="true">
+        <img src="assets/meadow.webp" fetchpriority="high" alt="" width="1672" height="941">
+        <div class="drift"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <svg class="plane" aria-hidden="true"><use href="#plane"/></svg>
+      <div class="wrap introduction">
+        <div class="greeting">Hi, I’m
+          <svg class="rays" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M7 24Q9 13 14 3M18 29Q27 19 37 14M24 40Q35 36 44 37"/>
+          </svg>
+        </div>
+        <h1 id="my-name">Aswini B.<svg aria-hidden="true" viewBox="0 0 423 32" preserveAspectRatio="none"><path d="M6 24Q180 -7 414 13Q329 11 270 24"/></svg></h1>
+        <p class="role">Software Developer <span>&amp;</span> Creative Designer</p>
+        <p class="intro-text">I’m an IT student in Tamil Nadu, India, building playful web apps and exploring machine learning.</p>
+        <div class="hero-actions">
+          <a class="button solid" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="button outline" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/aswini8989" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+          <a href="https://www.linkedin.com/in/aswini-balakrishnan-70099b293" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+          <a href="mailto:vijiaswini8@gmail.com" aria-label="Email Aswini"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+        </div>
+      </div>
+      <a href="#about" class="scroll" aria-label="Scroll to About"><svg class="icon" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
     </section>
-
-    <section id="education" class="fade-in">
-      <h2>Education</h2>
-      <ul>
-        <li><strong>B.Tech in Information Technology</strong>, Christ the King Engineering College (2023–2027)</li>
-        <li><strong>12th Standard</strong>, Govt. Higher Secondary School, Uchippuli (2021–2022)</li>
-      </ul>
-    </section>
-
-    <section id="skills" class="fade-in">
-      <h2>Technical Skills</h2>
-      <ul>
-        <li>Python (Basic)</li>
-        <li>C, Java (Basic)</li>
-        <li>HTML, CSS (Basic)</li>
-        <li>Adobe Photoshop, Canva, Kinemaster</li>
-      </ul>
-      <h2>Soft Skills & Hobbies</h2>
-      <ul>
-        <li>Strong Communication & Understanding</li>
-        <li>Singing, Volleyball, Designing, Editing</li>
-      </ul>
-    </section>
-
-    <section class="fade-in">
-      <h2>Internship</h2>
-      <p><strong>CodTech (2025 – Present)</strong><br />
-      Working on real-world data science and AI projects as part of a structured internship program.</p>
-    </section>
-
-    <section id="projects" class="fade-in">
-      <h2>Projects</h2>
-      <p><strong>House Price Prediction</strong><br />
-      Developed a ML model to predict house prices using Python, Pandas, and Scikit-learn.<br />
-      <a href="https://github.com/aswini8989/end_to_end-task3.git" target="_blank">GitHub Repo</a>
-      </p>
-    </section>
-
-    <section id="certifications" class="fade-in">
-      <h2>Certifications</h2>
-      <ul>
-        <li>Oracle Cloud Infrastructure – Foundations Associate (2025)</li>
-        <li>Oracle Cloud Infrastructure – AI Foundations (2025)</li>
-        <li>Introduction to Machine Learning – NPTEL, IIT Madras (2025)</li>
-        <li>Brochure Design – EMICA'25 Symposium (2025)</li>
-      </ul>
-      <div class="cert-images">
-        <a href="oraclecertificate.jpg" target="_blank"><img src="oraclecertificate.jpg" alt="Oracle Cloud Foundations" /></a>
-        <a href="npte_certificate.jpg" target="_blank"><img src="npte_certificate.jpg" alt="NPTEL Machine Learning" /></a>
-        <a href="npte_certificate.jpg" target="_blank"><img src="oraclecertificateal.jpg" alt="Oracle AI Foundations" /></a>
-        <a href="bdwincertificate.jpg" target="_blank"><img src="bdwincertificate.jpg" alt="Brochure Design Certificate" /></a>
+    <section id="about" class="section wrap" aria-labelledby="about-title">
+      <figure class="photo">
+        <img src="assets/aswini.jpg" width="1280" height="1280" alt="Portrait of Aswini Balakrishnan" loading="lazy">
+        <figcaption>Aswini Balakrishnan <svg viewBox="0 0 40 38" aria-hidden="true"><path d="M19 34C10 26-3 15 4 7c6-7 13-1 15 6 4-12 16-14 18-3 2 9-12 19-18 24Z"/></svg></figcaption>
+        <svg class="photo-stars" aria-hidden="true"><use href="#stars"/></svg>
+      </figure>
+      <div class="bio">
+        <h2 id="about-title">About <span class="marked">me</span></h2>
+        <p>I’m Aswini, an Information Technology student at Christ the King Engineering College. I spent six months on my college’s design team and earned a Certificate of Excellence in brochure design at EMICA ’25.</p>
+        <p>These days I split my time between building web apps and training models in Python. Away from my laptop, I love singing and playing volleyball.</p>
+        <h3>My toolkit</h3>
+        <dl class="toolkit">
+          <div><dt><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Development</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Java, C</dd></div>
+          <div><dt><svg class="icon" aria-hidden="true"><use href="#brain"/></svg>Data &amp; AI</dt><dd>Python, pandas, scikit-learn, YOLOv5</dd></div>
+          <div><dt><svg class="icon" aria-hidden="true"><use href="#pen"/></svg>Design</dt><dd>Photoshop, Canva, Adobe Express, KineMaster</dd></div>
+        </dl>
       </div>
     </section>
-
-    <section id="contact" class="contact fade-in">
-      <h2>Contact</h2>
-      <a href="mailto:vijiaswini8@gmail.com">vijiaswini8@gmail.com</a>
-      <a href="tel:+918122827516">+91 81228 27516</a>
-      <a href="https://www.linkedin.com/in/aswini-balakrishnan-70099b293" target="_blank">LinkedIn Profile</a>
-      <a class="button" href="resume.pdf" download="Aswini_Resume.pdf">Download My Resume</a>
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="heading">
+          <h2 id="projects-title">Selected <span class="marked">projects</span></h2>
+          <a href="https://github.com/aswini8989" class="link-arrow" target="_blank" rel="noopener">More on GitHub <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+        <div class="gallery">
+          <article class="project">
+            <div class="cover school" aria-hidden="true"></div>
+            <p class="tech">React · TypeScript · Supabase</p>
+            <h3><button aria-haspopup="dialog">School Application Form<svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button></h3>
+            <p>An online admissions form that gives families a reference number when they apply.</p>
+            <template>
+              <p>I grouped the questions by student, guardian, and school history so families can work through one topic at a time. Field validation flags errors before the application is sent.</p>
+              <p>A server function handles the submission. Once it succeeds, the form shows the application ID and offers a clean start for another student.</p>
+              <div class="actions">
+                <a class="button solid" href="https://school-application-form.vercel.app/" target="_blank" rel="noopener">Visit site <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="link-arrow" href="https://github.com/aswini8989/school-application-form" target="_blank" rel="noopener">View code <svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+              </div>
+            </template>
+          </article>
+          <article class="project">
+            <div class="cover mask" aria-hidden="true"></div>
+            <p class="tech">Python · YOLOv5 · Google Colab</p>
+            <h3><button aria-haspopup="dialog">Face Mask Detection<svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button></h3>
+            <p>A computer vision model that identifies faces with and without masks in images and video.</p>
+            <template>
+              <p>An image can contain several people, each wearing a mask or going without one. A single label for the whole image would miss that distinction.</p>
+              <p>I trained a YOLOv5 detector in Google Colab to locate individual faces and assign each one a label. The training notebook documents the work from the dataset to the model.</p>
+              <div class="actions">
+                <a class="button solid" href="https://github.com/aswini8989/facemask_detection_yolo/blob/main/facemask_detection_dl.ipynb" target="_blank" rel="noopener">Open notebook <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="link-arrow" href="https://github.com/aswini8989/facemask_detection_yolo" target="_blank" rel="noopener">View code <svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+              </div>
+            </template>
+          </article>
+          <article class="project">
+            <div class="cover bubbles" aria-hidden="true"></div>
+            <p class="tech">JavaScript · HTML Canvas · CSS</p>
+            <h3><button aria-haspopup="dialog">Bubble Shooter<svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button></h3>
+            <p>A browser game where you bank shots off the walls to pop clusters of matching bubbles.</p>
+            <template>
+              <p>Each shot travels freely until it hits the grid. I used a staggered layout to snap the bubble into place, then checked its neighbors for a chain of the same color.</p>
+              <p>Groups of three or more disappear and add to the score. The game supports both mouse and touch controls, with a preview of the next bubble so players can plan ahead.</p>
+              <div class="actions">
+                <a class="button solid" href="https://aswini8989.github.io/bubble-shooter-game/" target="_blank" rel="noopener">Play game <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="link-arrow" href="https://github.com/aswini8989/bubble-shooter-game" target="_blank" rel="noopener">View code <svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+              </div>
+            </template>
+          </article>
+          <article class="project">
+            <div class="cover house" aria-hidden="true"></div>
+            <p class="tech">Python · pandas · scikit-learn</p>
+            <h3><button aria-haspopup="dialog">House Price Prediction<svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></button></h3>
+            <p>A regression project that uses housing data to estimate a property’s price.</p>
+            <template>
+              <p>I used pandas to organize the housing data and scikit-learn to train a model in Python. The goal was to learn the relationship between a home’s recorded features and its price.</p>
+              <p>Unlike my face mask detector, which picks between two labels, this model predicts a number. A useful way to evaluate that prediction is to measure how far it falls from an actual sale price.</p>
+              <div class="actions">
+                <a class="button solid" href="assets/certificates/nptel.jpg" target="_blank" rel="noopener">My ML certificate <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+              </div>
+            </template>
+          </article>
+        </div>
+      </div>
     </section>
-
-    <section class="resume-viewer fade-in">
-      <h2>View My Resume</h2>
-      <iframe src="resume.pdf"></iframe>
+    <section id="journey" class="section wrap" aria-labelledby="journey-title">
+      <h2 id="journey-title">My <span class="marked">journey</span></h2>
+      <div class="journey-grid">
+        <div>
+          <h3>Experience &amp; education</h3>
+          <ol class="timeline">
+            <li>
+              <span>2025</span>
+              <h4>Data Science &amp; AI Intern</h4>
+              <p>CodTech</p>
+            </li>
+            <li>
+              <span>2023 – 2027</span>
+              <h4>B.Tech in Information Technology</h4>
+              <p>Christ the King Engineering College</p>
+            </li>
+            <li>
+              <span>2021 – 2022</span>
+              <h4>Higher Secondary Education</h4>
+              <p>Government Higher Secondary School, Uchippuli</p>
+            </li>
+          </ol>
+        </div>
+        <div class="credentials">
+          <h3>Certificates &amp; awards</h3>
+          <a href="assets/certificates/oci-ai.jpg">
+            <svg class="icon" aria-hidden="true"><use href="#award"/></svg>
+            <span>OCI AI Foundations Associate<small>Oracle · May 2025</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+          <a href="assets/certificates/oci.jpg">
+            <svg class="icon" aria-hidden="true"><use href="#award"/></svg>
+            <span>OCI Foundations Associate<small>Oracle · April 2025</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+          <a href="assets/certificates/nptel.jpg">
+            <svg class="icon" aria-hidden="true"><use href="#award"/></svg>
+            <span>Introduction to Machine Learning<small>NPTEL, IIT Madras · April 2025</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+          <a href="assets/certificates/brochure-design.jpg">
+            <svg class="icon" aria-hidden="true"><use href="#award"/></svg>
+            <span>Brochure Design<small>EMICA ’25 Symposium · April 2025</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg>
+          </a>
+        </div>
+      </div>
+      <a class="link-arrow" href="assets/Aswini-Balakrishnan-Resume.pdf" target="_blank" rel="noopener">View my resume <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
     </section>
-  </div>
-
-  <script src="script.js"></script>
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <svg class="plane" aria-hidden="true"><use href="#plane"/></svg>
+        <h2 id="contact-title">Let’s <span class="marked">talk.</span></h2>
+        <p>Have a project in mind or an internship opportunity? I’d love to hear from you.</p>
+        <div class="email">
+          <a href="mailto:vijiaswini8@gmail.com">vijiaswini8@gmail.com</a>
+          <button type="button" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+          <span role="status"></span>
+        </div>
+        <div class="contact-links">
+          <a class="link-arrow" href="https://github.com/aswini8989" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="link-arrow" href="https://www.linkedin.com/in/aswini-balakrishnan-70099b293" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="link-arrow" href="tel:+918122827516">Phone <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Aswini Balakrishnan</span>
+      <a href="#home" class="link-arrow">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="detail-title">
+    <button class="close" aria-label="Close details" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="detail"></div>
+  </dialog>
 </body>
 </html>

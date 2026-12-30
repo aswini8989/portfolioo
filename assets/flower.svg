@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#102c4a" rx="16"/>
+  <g fill="#fffdf7">
+    <ellipse id="p" cx="32" cy="32" rx="7.5" ry="26"/>
+    <use href="#p" transform="rotate(45 32 32)"/>
+    <use href="#p" transform="rotate(90 32 32)"/>
+    <use href="#p" transform="rotate(135 32 32)"/>
+  </g>
+  <circle fill="#ffbd31" cx="32" cy="32" r="10"/>
+</svg>
